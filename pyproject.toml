@@ -1,0 +1,10 @@
+[project]
+name = "testing-anastruct"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "anastruct>=1.7.0",
+    "matplotlib>=3.11.0",
+]
